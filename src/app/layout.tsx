@@ -4,7 +4,8 @@ import "./globals.css";
 import { Providers } from "@/components/providers";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-import { siteConfig } from "@/lib/site-config";
+import { SiteDataProvider } from "@/lib/siteDataContext";
+import { getSiteData } from "@/lib/data";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -12,16 +13,23 @@ const inter = Inter({
   display: "swap",
 });
 
-export const metadata: Metadata = {
-  title: `${siteConfig.name} — ${siteConfig.tagline}`,
-  description: siteConfig.description,
-  keywords: ["shoes", "footwear", "sneakers", "whatsapp shoe shop", "modern sneakers", "Sri Lanka footwear"],
-  openGraph: {
-    title: `${siteConfig.name} — ${siteConfig.tagline}`,
-    description: siteConfig.description,
-    type: "website",
-  },
-};
+export function generateMetadata(): Metadata {
+  const siteData = getSiteData();
+  const title = typeof siteData.content?.common?.websiteTitle === 'string'
+    ? siteData.content.common.websiteTitle
+    : typeof siteData.merchant?.businessName === 'string'
+    ? siteData.merchant.businessName
+    : "AURA FOOTWEAR";
+  const desc = typeof siteData.content?.common?.shortDescription === 'string'
+    ? siteData.content.common.shortDescription
+    : typeof siteData.merchant?.description === 'string'
+    ? siteData.merchant.description
+    : "Discover stylish, comfortable footwear and order directly through WhatsApp with personalized customer care.";
+  return {
+    title: `${title} — Step Into Something Better`,
+    description: desc,
+  };
+}
 
 export default function RootLayout({
   children,
@@ -33,11 +41,16 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} font-sans h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-white text-stone-900 selection:bg-emerald-500 selection:text-white">
+      <body
+        suppressHydrationWarning
+        className="min-h-full flex flex-col bg-white text-stone-900 selection:bg-emerald-500 selection:text-white"
+      >
         <Providers>
-          <Navbar />
-          <main className="flex-1">{children}</main>
-          <Footer />
+          <SiteDataProvider>
+            <Navbar />
+            <main className="flex-1">{children}</main>
+            <Footer />
+          </SiteDataProvider>
         </Providers>
       </body>
     </html>

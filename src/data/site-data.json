@@ -1,0 +1,332 @@
+{
+  "project": {
+    "id": "aura-footwear-demo",
+    "title": "Aura Footwear Demo",
+    "status": "APPROVED"
+  },
+  "merchant": {
+    "businessName": "AURA FOOTWEAR",
+    "description": "Modern, comfortable footwear crafted for everyday movement. Direct WhatsApp ordering with fast, friendly support.",
+    "contact": {
+      "phone": "+94 77 123 4567",
+      "email": "hello@aurafootwear.com",
+      "whatsapp": "+94 77 123 4567"
+    },
+    "address": {
+      "line1": "10 Galle Road",
+      "city": "Colombo",
+      "district": "Colombo",
+      "province": "Western",
+      "postalCode": "00300"
+    }
+  },
+  "template": {
+    "id": "shoe-store-template",
+    "name": "Aura Footwear Template",
+    "engine": "NEXT_STATIC_EXPORT",
+    "structure": {
+      "pages": ["home", "shop", "about_us", "contact"],
+      "theme": {
+        "primaryColor": "#059669",
+        "secondaryColor": "#0c0a09",
+        "accentColor": "#10b981",
+        "backgroundColor": "#ffffff",
+        "textColor": "#0c0a09",
+        "headingFont": "Inter",
+        "bodyFont": "Inter",
+        "baseSize": "16px",
+        "heroMinHeight": "75vh",
+        "sectionPadding": "5rem"
+      }
+    }
+  },
+  "requirements": {
+    "requiredPages": ["home", "shop", "about_us", "contact"],
+    "requiredFeatures": []
+  },
+  "content": {
+    "common": {
+      "websiteTitle": "AURA FOOTWEAR",
+      "tagline": "COLOMBO • FOOTWEAR",
+      "shortDescription": "Modern, comfortable footwear crafted for everyday movement. Direct WhatsApp ordering with fast, friendly support.",
+      "logoUrl": "",
+      "whatsappNumber": "+94 77 123 4567",
+      "phone": "+94 77 123 4567",
+      "email": "hello@aurafootwear.com",
+      "location": "Colombo, Sri Lanka",
+      "navHome": "Home",
+      "navShop": "Shop",
+      "navAbout": "About",
+      "navContact": "Contact",
+      "headerCtaText": "WhatsApp Us",
+      "footerNavHeading": "Navigation",
+      "footerCollectionsHeading": "Collections",
+      "footerContactHeading": "Direct Contact",
+      "footerCopyright": "© 2026 AURA FOOTWEAR. All rights reserved.",
+      "footerBadge1": "WhatsApp Ordering Platform",
+      "footerBadge2": "Fast Islandwide Delivery"
+    },
+    "home": {
+      "heroEyebrow": "Step Into Something Better",
+      "heroTitle": "Find Your Perfect Pair.",
+      "heroSubtitle": "Thoughtfully engineered footwear combining modern aesthetics, cloud-like comfort, and premium materials. Browse the collection and order directly on WhatsApp.",
+      "heroPrimaryCtaText": "Shop Collection",
+      "heroSecondaryCtaText": "Chat on WhatsApp",
+      "heroBannerImageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop",
+      "heroStat1Number": "100%",
+      "heroStat1Label": "Authentic & Tested",
+      "heroStat2Number": "< 5 min",
+      "heroStat2Label": "WhatsApp Reply",
+      "heroStat3Number": "Free",
+      "heroStat3Label": "Sizing Assistance",
+      "heroBadgeTitle": "Urban Runner v2",
+      "heroBadgeSubtitle": "Bestseller In Stock",
+      "heroFloatingPillText": "Instant Inquiries Available",
+      
+      "featuredEyebrow": "Our Collection",
+      "featuredHeading": "Made to Move With You",
+      "featuredDescription": "Curated everyday silhouettes designed for seamless balance between style, versatility, and anatomical support.",
+      "featuredViewAllText": "View All Shoes",
+      
+      "whyChooseUsEyebrow": "Why Choose Us",
+      "whyChooseUsHeading": "Crafted for Comfort, Built for Trust",
+      "whyChooseUsDescription": "We simplify footwear shopping by providing honest craftsmanship and direct WhatsApp communication.",
+      "values": [
+        {
+          "id": "quality",
+          "title": "Quality First",
+          "description": "Carefully selected materials and reinforced construction built to withstand everyday wear and tear."
+        },
+        {
+          "id": "comfort",
+          "title": "All-Day Comfort",
+          "description": "Anatomically cushioned footbeds and lightweight soles that keep your feet refreshed from morning to night."
+        },
+        {
+          "id": "easy-ordering",
+          "title": "Instant WhatsApp Ordering",
+          "description": "No tedious checkouts or account creation. Chat with real people and get custom size recommendations instantly."
+        },
+        {
+          "id": "fast-delivery",
+          "title": "Prompt Reliable Service",
+          "description": "Quick dispatch, careful packaging, and doorstep delivery with friendly post-purchase support."
+        }
+      ],
+      
+      "ctaEyebrow": "Direct WhatsApp Ordering",
+      "ctaHeading": "Found a pair you love? Chat with us directly.",
+      "ctaDescription": "Have a question about sizing, colorways, in-stock availability, or islandwide delivery? Our team is active and ready to assist you on WhatsApp right away.",
+      "ctaButtonText": "Chat With Us on WhatsApp",
+      "ctaBadge1": "Fast Response Time",
+      "ctaBadge2": "Guaranteed Perfect Size Fit",
+      "ctaBadge3": "Helpline Available",
+      
+      "testimonialsEyebrow": "Real Feedback",
+      "testimonialsHeading": "What Our Customers Say",
+      "testimonialsDescription": "Genuine experiences from shoe lovers who ordered through our WhatsApp store.",
+      "testimonials": [
+        {
+          "id": "t1",
+          "name": "Sarah Jenkins",
+          "location": "Colombo",
+          "product": "Urban Runner",
+          "date": "2 days ago",
+          "comment": "Absolutely love my Urban Runners! The comfort is out of this world and ordering via WhatsApp was instant and super personal."
+        },
+        {
+          "id": "t2",
+          "name": "Daniel Silva",
+          "location": "Kandy",
+          "product": "Minimalist Court White",
+          "date": "1 week ago",
+          "comment": "Great minimalist design, comfortable fit, and the ordering process was so seamless. They helped me pick the right size right away!"
+        },
+        {
+          "id": "t3",
+          "name": "Emily Fernando",
+          "location": "Galle",
+          "product": "Classic Leather Sneaker",
+          "date": "2 weeks ago",
+          "comment": "Very happy with the customer care and the shoes. The leather feels soft and premium. Will definitely order my next pair here."
+        },
+        {
+          "id": "t4",
+          "name": "Marcus Vance",
+          "location": "Negombo",
+          "product": "Active Pro Velocity",
+          "date": "3 weeks ago",
+          "comment": "Finally a shoe store that doesn't make ordering complicated. Found the pair, clicked WhatsApp, delivered in 2 days. 10/10!"
+        }
+      ]
+    },
+    "shop": {
+      "bannerEyebrow": "Full Catalog",
+      "bannerHeading": "The Shoe Collection",
+      "bannerDescription": "Browse our styles below. Click \"Order on WhatsApp\" on any shoe to immediately open a pre-filled WhatsApp chat with sizing and availability queries.",
+      "bannerCtaText": "Custom Inquiry",
+      "bottomBannerTitle": "Need custom sizing advice?",
+      "bottomBannerDescription": "We can guide you with insole measurements and size conversions.",
+      "bottomBannerCtaText": "Ask on WhatsApp"
+    },
+    "products": [
+      {
+        "id": "urban-runner",
+        "name": "Urban Runner",
+        "category": "Sneakers",
+        "price": "Rs. 12,500",
+        "originalPrice": "Rs. 15,000",
+        "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=900&auto=format&fit=crop",
+        "description": "Lightweight aerodynamic everyday running shoe featuring responsive cushioned sole technology and breathable mesh.",
+        "badge": "Bestseller",
+        "rating": "4.9",
+        "reviewsCount": "128",
+        "sizes": "39 - 44 EU",
+        "orderButtonText": "Order on WhatsApp"
+      },
+      {
+        "id": "classic-leather",
+        "name": "Classic Leather Sneaker",
+        "category": "Casual",
+        "price": "Rs. 14,800",
+        "originalPrice": "",
+        "imageUrl": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?q=80&w=900&auto=format&fit=crop",
+        "description": "Handcrafted low-top silhouette made from full-grain supple leather with memory foam footbeds for day-long ease.",
+        "badge": "Trending",
+        "rating": "4.8",
+        "reviewsCount": "94",
+        "sizes": "40 - 45 EU",
+        "orderButtonText": "Order on WhatsApp"
+      },
+      {
+        "id": "street-flex",
+        "name": "Street Flex Knit",
+        "category": "Sneakers",
+        "price": "Rs. 11,900",
+        "originalPrice": "Rs. 13,500",
+        "imageUrl": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=900&auto=format&fit=crop",
+        "description": "Flexible, ultra-adaptive engineered knit upper designed for urban commutes and dynamic movement.",
+        "badge": "New Arrival",
+        "rating": "4.7",
+        "reviewsCount": "65",
+        "sizes": "38 - 43 EU",
+        "orderButtonText": "Order on WhatsApp"
+      },
+      {
+        "id": "everyday-comfort",
+        "name": "Everyday Comfort Trainer",
+        "category": "Casual",
+        "price": "Rs. 12,900",
+        "originalPrice": "",
+        "imageUrl": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=900&auto=format&fit=crop",
+        "description": "Designed for those on their feet all day. Soft dual-density sole with arch contouring support.",
+        "badge": "Bestseller",
+        "rating": "5.0",
+        "reviewsCount": "210",
+        "sizes": "39 - 45 EU",
+        "orderButtonText": "Order on WhatsApp"
+      },
+      {
+        "id": "minimal-white",
+        "name": "Minimalist Court White",
+        "category": "Casual",
+        "price": "Rs. 13,500",
+        "originalPrice": "",
+        "imageUrl": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?q=80&w=900&auto=format&fit=crop",
+        "description": "Clean, unbranded, timeless court sneaker that pairs effortlessly with tailored trousers or relaxed denim.",
+        "badge": "Trending",
+        "rating": "4.9",
+        "reviewsCount": "142",
+        "sizes": "40 - 44 EU",
+        "orderButtonText": "Order on WhatsApp"
+      },
+      {
+        "id": "active-pro",
+        "name": "Active Pro Velocity",
+        "category": "Athletic",
+        "price": "Rs. 16,200",
+        "originalPrice": "Rs. 18,500",
+        "imageUrl": "https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?q=80&w=900&auto=format&fit=crop",
+        "description": "High-performance training sneaker engineered with shock absorbing heel strike and reinforced lateral stability.",
+        "badge": "Limited",
+        "rating": "4.8",
+        "reviewsCount": "88",
+        "sizes": "40 - 45 EU",
+        "orderButtonText": "Order on WhatsApp"
+      },
+      {
+        "id": "classic-low",
+        "name": "Heritage Low Canvas",
+        "category": "Casual",
+        "price": "Rs. 9,800",
+        "originalPrice": "",
+        "imageUrl": "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?q=80&w=900&auto=format&fit=crop",
+        "description": "Durable organic cotton canvas with vulcanized rubber sole and contrast stitch detailing.",
+        "badge": "",
+        "rating": "4.6",
+        "reviewsCount": "76",
+        "sizes": "38 - 44 EU",
+        "orderButtonText": "Order on WhatsApp"
+      },
+      {
+        "id": "city-walk",
+        "name": "City Walk Suede Loafer",
+        "category": "Loafers",
+        "price": "Rs. 15,900",
+        "originalPrice": "",
+        "imageUrl": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?q=80&w=900&auto=format&fit=crop",
+        "description": "Velvety Italian suede driving loafer crafted for smart casual comfort with flexible studded grip.",
+        "badge": "New Arrival",
+        "rating": "4.9",
+        "reviewsCount": "53",
+        "sizes": "40 - 44 EU",
+        "orderButtonText": "Order on WhatsApp"
+      }
+    ],
+    "about": {
+      "heroEyebrow": "More Than Just Shoes",
+      "heroTitle": "Crafted for the Miles Ahead.",
+      "heroSubtitle": "We believe that high-quality footwear shouldn’t come with an inflated price tag or a frustrating shopping experience.",
+      "storyHeading": "Our Story",
+      "storyParagraph1": "AURA FOOTWEAR began with a simple observation: finding shoes that look elegant, feel feather-light, and last through daily wear shouldn’t feel like a gamble.",
+      "storyParagraph2": "Instead of building complex corporate checkout portals with hidden handling fees and robotic responses, we chose a boutique model. You browse our styles, talk directly with us on WhatsApp, and receive honest personal guidance on fit, sizing, and styling.",
+      "storyBrowseText": "Browse the Collection",
+      "storyImageUrl": "https://images.unsplash.com/photo-1556906781-9a412961c28c?q=80&w=1000&auto=format&fit=crop",
+      "valuesHeading": "Our Guiding Values",
+      "valuesSubtitle": "The four pillars that guide every pair we curate and every customer we serve.",
+      "val1Title": "Quality First",
+      "val1Body": "Premium materials, reinforced stitching, and rigorous quality inspection on each pair.",
+      "val2Title": "Modern Style",
+      "val2Body": "Timeless minimal designs that transition effortlessly between work and casual weekends.",
+      "val3Title": "Personal Touch",
+      "val3Body": "Real one-on-one WhatsApp communication for sizing recommendations and support.",
+      "val4Title": "All-Day Comfort",
+      "val4Body": "Ergonomic arches, shock-absorbing outsoles, and breathable soft linings.",
+      "bottomCtaHeading": "Have a question about our shoes?",
+      "bottomCtaDescription": "Reach out to our team directly on WhatsApp. We are always happy to help you find your ideal pair.",
+      "bottomCtaButtonText": "Chat with Our Team"
+    },
+    "contact": {
+      "heroEyebrow": "Get In Touch",
+      "heroHeading": "We're Here to Help",
+      "heroDescription": "Have questions on sizing, order tracking, or in-store stock? Chat with us instantly on WhatsApp or send a message below.",
+      "whatsappCardBadge": "Fastest Response Channel",
+      "whatsappCardTitle": "WhatsApp Support",
+      "whatsappCardDescription": "Skip the emails and wait times. Chat live with a footwear specialist who can share real-time stock photos, recommend sizing, and confirm your order in minutes.",
+      "whatsappCardButtonText": "Message Us on WhatsApp",
+      "shopInfoTitle": "Shop Information",
+      "phone": "+94 77 123 4567",
+      "email": "hello@aurafootwear.com",
+      "location": "Colombo, Sri Lanka",
+      "openingHours": "Mon - Sat: 9:00 AM - 8:00 PM (Sun: 10:00 AM - 5:00 PM)",
+      "formHeading": "Send Us a Quick Message",
+      "formDescription": "Submitting will launch a pre-formatted message in WhatsApp for immediate response.",
+      "formNameLabel": "Your Name *",
+      "formContactLabel": "Phone Number / Email",
+      "formShoeLabel": "Shoe Model of Interest (Optional)",
+      "formMessageLabel": "Message / Inquiry *",
+      "formSubmitButtonText": "Send via WhatsApp"
+    }
+  },
+  "media": {}
+}

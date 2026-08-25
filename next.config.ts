@@ -1,14 +1,17 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next';
+
+const basePath = (process.env.NEXT_PUBLIC_SITE_BASE_PATH ?? '').replace(
+  /\/$/,
+  '',
+);
 
 const nextConfig: NextConfig = {
-  images: {
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "images.unsplash.com",
-      },
-    ],
-  },
+  output: 'export',
+  trailingSlash: true,
+  outputFileTracingRoot: process.cwd(),
+  basePath,
+  assetPrefix: basePath || undefined,
+  images: { unoptimized: true },
 };
 
 export default nextConfig;

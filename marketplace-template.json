@@ -1,0 +1,251 @@
+{
+  "framework": "nextjs-static-export",
+  "version": 2,
+  "visualEditing": {
+    "contractVersion": 1,
+    "mode": "strict",
+    "controlOnlyPaths": [
+      "products[*].id",
+      "home.values[*].id",
+      "home.testimonials[*].id"
+    ]
+  },
+  "siteDataFile": "src/data/site-data.json",
+  "outputDirectory": "out",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "basePathEnvVar": "NEXT_PUBLIC_SITE_BASE_PATH",
+  "pages": [
+    {
+      "id": "home",
+      "label": "Home",
+      "route": "/",
+      "required": true,
+      "description": "Shoe boutique home landing page"
+    },
+    {
+      "id": "shop",
+      "label": "Shop",
+      "route": "/shop",
+      "required": false,
+      "description": "Catalog of all footwear styles and WhatsApp order triggers"
+    },
+    {
+      "id": "about_us",
+      "label": "About Us",
+      "route": "/about",
+      "required": false,
+      "description": "Brand story and footwear craft values"
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "route": "/contact",
+      "required": true,
+      "description": "Direct WhatsApp contact and showroom information"
+    }
+  ],
+  "editorSchema": {
+    "version": 1,
+    "sections": [
+      {
+        "id": "common",
+        "path": "common",
+        "type": "object",
+        "label": "Brand & Header Content",
+        "fields": [
+          { "key": "websiteTitle", "type": "text", "label": "Website title / Brand Name", "required": true },
+          { "key": "tagline", "type": "text", "label": "Brand Sub-Tagline" },
+          { "key": "shortDescription", "type": "textarea", "label": "Short description" },
+          { "key": "logoUrl", "type": "image", "label": "Brand Logo (Optional)", "recommendedWidth": 256, "recommendedHeight": 256 },
+          { "key": "whatsappNumber", "type": "tel", "label": "WhatsApp Number", "required": true },
+          { "key": "phone", "type": "tel", "label": "Helpline Phone Number" },
+          { "key": "email", "type": "email", "label": "Contact Email" },
+          { "key": "location", "type": "text", "label": "Showroom Location" },
+          { "key": "navHome", "type": "text", "label": "Home Nav Label" },
+          { "key": "navShop", "type": "text", "label": "Shop Nav Label" },
+          { "key": "navAbout", "type": "text", "label": "About Nav Label" },
+          { "key": "navContact", "type": "text", "label": "Contact Nav Label" },
+          { "key": "headerCtaText", "type": "text", "label": "Header WhatsApp Button Label" },
+          { "key": "footerNavHeading", "type": "text", "label": "Footer Navigation Heading" },
+          { "key": "footerCollectionsHeading", "type": "text", "label": "Footer Collections Heading" },
+          { "key": "footerContactHeading", "type": "text", "label": "Footer Contact Heading" },
+          { "key": "footerCopyright", "type": "text", "label": "Footer Copyright Text" },
+          { "key": "footerBadge1", "type": "text", "label": "Footer Badge 1" },
+          { "key": "footerBadge2", "type": "text", "label": "Footer Badge 2" }
+        ]
+      },
+      {
+        "id": "home",
+        "path": "home",
+        "pageKey": "home",
+        "type": "object",
+        "label": "Home Page",
+        "fields": [
+          { "key": "heroEyebrow", "type": "text", "label": "Hero Eyebrow Badge" },
+          { "key": "heroTitle", "type": "text", "label": "Hero Headline", "required": true },
+          { "key": "heroSubtitle", "type": "textarea", "label": "Hero Description", "required": true },
+          { "key": "heroPrimaryCtaText", "type": "text", "label": "Shop Button Text" },
+          { "key": "heroSecondaryCtaText", "type": "text", "label": "WhatsApp Button Text" },
+          { "key": "heroBannerImageUrl", "type": "image", "label": "Hero Shoe Image", "recommendedWidth": 1200, "recommendedHeight": 900 },
+          { "key": "heroStat1Number", "type": "text", "label": "Stat 1 Number" },
+          { "key": "heroStat1Label", "type": "text", "label": "Stat 1 Label" },
+          { "key": "heroStat2Number", "type": "text", "label": "Stat 2 Number" },
+          { "key": "heroStat2Label", "type": "text", "label": "Stat 2 Label" },
+          { "key": "heroStat3Number", "type": "text", "label": "Stat 3 Number" },
+          { "key": "heroStat3Label", "type": "text", "label": "Stat 3 Label" },
+          { "key": "heroBadgeTitle", "type": "text", "label": "Hero Floating Card Title" },
+          { "key": "heroBadgeSubtitle", "type": "text", "label": "Hero Floating Card Subtitle" },
+          { "key": "heroFloatingPillText", "type": "text", "label": "Hero Floating Pill Text" },
+          { "key": "featuredEyebrow", "type": "text", "label": "Featured Eyebrow" },
+          { "key": "featuredHeading", "type": "text", "label": "Featured Section Heading" },
+          { "key": "featuredDescription", "type": "textarea", "label": "Featured Section Subtitle" },
+          { "key": "featuredViewAllText", "type": "text", "label": "Featured View All Text" },
+          { "key": "whyChooseUsEyebrow", "type": "text", "label": "Why Choose Us Eyebrow" },
+          { "key": "whyChooseUsHeading", "type": "text", "label": "Why Choose Us Heading" },
+          { "key": "whyChooseUsDescription", "type": "textarea", "label": "Why Choose Us Subtitle" },
+          { "key": "ctaEyebrow", "type": "text", "label": "WhatsApp Banner Eyebrow" },
+          { "key": "ctaHeading", "type": "text", "label": "WhatsApp Banner Heading" },
+          { "key": "ctaDescription", "type": "textarea", "label": "WhatsApp Banner Description" },
+          { "key": "ctaButtonText", "type": "text", "label": "WhatsApp Banner Button" },
+          { "key": "ctaBadge1", "type": "text", "label": "WhatsApp Banner Badge 1" },
+          { "key": "ctaBadge2", "type": "text", "label": "WhatsApp Banner Badge 2" },
+          { "key": "ctaBadge3", "type": "text", "label": "WhatsApp Banner Badge 3" },
+          { "key": "testimonialsEyebrow", "type": "text", "label": "Testimonials Eyebrow" },
+          { "key": "testimonialsHeading", "type": "text", "label": "Testimonials Heading" },
+          { "key": "testimonialsDescription", "type": "textarea", "label": "Testimonials Subtitle" }
+        ]
+      },
+      {
+        "id": "shop",
+        "path": "shop",
+        "pageKey": "shop",
+        "type": "object",
+        "label": "Shop Page Header",
+        "fields": [
+          { "key": "bannerEyebrow", "type": "text", "label": "Banner Eyebrow" },
+          { "key": "bannerHeading", "type": "text", "label": "Banner Heading", "required": true },
+          { "key": "bannerDescription", "type": "textarea", "label": "Banner Description" },
+          { "key": "bannerCtaText", "type": "text", "label": "Banner Button Label" },
+          { "key": "bottomBannerTitle", "type": "text", "label": "Bottom Sizing Banner Title" },
+          { "key": "bottomBannerDescription", "type": "textarea", "label": "Bottom Sizing Banner Subtitle" },
+          { "key": "bottomBannerCtaText", "type": "text", "label": "Bottom Sizing Banner CTA" }
+        ]
+      },
+      {
+        "id": "products",
+        "path": "products",
+        "pageKey": "shop",
+        "type": "list",
+        "label": "Products Catalog",
+        "itemLabel": "Shoe Item",
+        "minItems": 1,
+        "fields": [
+          { "key": "id", "type": "text", "label": "System ID" },
+          { "key": "name", "type": "text", "label": "Shoe Name", "required": true },
+          { "key": "category", "type": "text", "label": "Category" },
+          { "key": "price", "type": "text", "label": "Current Price", "required": true },
+          { "key": "originalPrice", "type": "text", "label": "Original Price" },
+          { "key": "imageUrl", "type": "image", "label": "Product Photo", "recommendedWidth": 900, "recommendedHeight": 675 },
+          { "key": "description", "type": "textarea", "label": "Description" },
+          { "key": "badge", "type": "text", "label": "Badge" },
+          { "key": "rating", "type": "text", "label": "Rating" },
+          { "key": "reviewsCount", "type": "text", "label": "Reviews Count" },
+          { "key": "sizes", "type": "text", "label": "Available Sizes" },
+          { "key": "orderButtonText", "type": "text", "label": "Order Button Label" }
+        ]
+      },
+      {
+        "id": "about",
+        "path": "about",
+        "pageKey": "about_us",
+        "type": "object",
+        "label": "About Page",
+        "fields": [
+          { "key": "heroEyebrow", "type": "text", "label": "Hero Eyebrow" },
+          { "key": "heroTitle", "type": "text", "label": "Hero Title", "required": true },
+          { "key": "heroSubtitle", "type": "textarea", "label": "Hero Subtitle" },
+          { "key": "storyHeading", "type": "text", "label": "Our Story Heading" },
+          { "key": "storyParagraph1", "type": "textarea", "label": "Story Paragraph 1" },
+          { "key": "storyParagraph2", "type": "textarea", "label": "Story Paragraph 2" },
+          { "key": "storyBrowseText", "type": "text", "label": "Story Browse Link Text" },
+          { "key": "storyImageUrl", "type": "image", "label": "About Story Image", "recommendedWidth": 1000, "recommendedHeight": 750 },
+          { "key": "valuesHeading", "type": "text", "label": "Values Heading" },
+          { "key": "valuesSubtitle", "type": "textarea", "label": "Values Subtitle" },
+          { "key": "val1Title", "type": "text", "label": "Value 1 Title" },
+          { "key": "val1Body", "type": "textarea", "label": "Value 1 Body" },
+          { "key": "val2Title", "type": "text", "label": "Value 2 Title" },
+          { "key": "val2Body", "type": "textarea", "label": "Value 2 Body" },
+          { "key": "val3Title", "type": "text", "label": "Value 3 Title" },
+          { "key": "val3Body", "type": "textarea", "label": "Value 3 Body" },
+          { "key": "val4Title", "type": "text", "label": "Value 4 Title" },
+          { "key": "val4Body", "type": "textarea", "label": "Value 4 Body" },
+          { "key": "bottomCtaHeading", "type": "text", "label": "Bottom CTA Heading" },
+          { "key": "bottomCtaDescription", "type": "textarea", "label": "Bottom CTA Description" },
+          { "key": "bottomCtaButtonText", "type": "text", "label": "Bottom CTA Button Text" }
+        ]
+      },
+      {
+        "id": "contact",
+        "path": "contact",
+        "pageKey": "contact",
+        "type": "object",
+        "label": "Contact Page",
+        "fields": [
+          { "key": "heroEyebrow", "type": "text", "label": "Hero Eyebrow" },
+          { "key": "heroHeading", "type": "text", "label": "Hero Heading", "required": true },
+          { "key": "heroDescription", "type": "textarea", "label": "Hero Subtitle" },
+          { "key": "whatsappCardBadge", "type": "text", "label": "WhatsApp Card Badge" },
+          { "key": "whatsappCardTitle", "type": "text", "label": "WhatsApp Card Title" },
+          { "key": "whatsappCardDescription", "type": "textarea", "label": "WhatsApp Card Description" },
+          { "key": "whatsappCardButtonText", "type": "text", "label": "WhatsApp Card Button Text" },
+          { "key": "shopInfoTitle", "type": "text", "label": "Shop Information Title" },
+          { "key": "phone", "type": "tel", "label": "Phone Support Number" },
+          { "key": "email", "type": "email", "label": "Email Address" },
+          { "key": "location", "type": "text", "label": "Location Address" },
+          { "key": "openingHours", "type": "text", "label": "Opening Hours" },
+          { "key": "formHeading", "type": "text", "label": "Contact Form Heading" },
+          { "key": "formDescription", "type": "textarea", "label": "Contact Form Description" },
+          { "key": "formNameLabel", "type": "text", "label": "Name Field Label" },
+          { "key": "formContactLabel", "type": "text", "label": "Contact Field Label" },
+          { "key": "formShoeLabel", "type": "text", "label": "Shoe Field Label" },
+          { "key": "formMessageLabel", "type": "text", "label": "Message Field Label" },
+          { "key": "formSubmitButtonText", "type": "text", "label": "Form Submit Button Text" }
+        ]
+      }
+    ]
+  },
+  "themeSchema": {
+    "version": 1,
+    "tokens": [
+      "colors.primary",
+      "colors.secondary",
+      "colors.accent",
+      "colors.background",
+      "colors.text",
+      "typography.headingFont",
+      "typography.bodyFont",
+      "typography.baseSize",
+      "spacing.heroMinHeight",
+      "spacing.sectionPadding"
+    ],
+    "defaults": {
+      "colors": {
+        "primary": "#059669",
+        "secondary": "#0c0a09",
+        "accent": "#10b981",
+        "background": "#ffffff",
+        "text": "#0c0a09"
+      },
+      "typography": {
+        "headingFont": "Inter",
+        "bodyFont": "Inter",
+        "baseSize": "16px"
+      },
+      "spacing": {
+        "heroMinHeight": "75vh",
+        "sectionPadding": "5rem"
+      }
+    }
+  }
+}

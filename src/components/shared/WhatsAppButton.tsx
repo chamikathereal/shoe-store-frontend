@@ -2,7 +2,7 @@
 
 import React from "react";
 import { MessageCircle } from "lucide-react";
-import { getWhatsAppUrl } from "@/lib/site-config";
+import { useSiteData, getWhatsAppUrlFromNumber } from "@/lib/siteDataContext";
 import { cn } from "@/lib/utils";
 
 interface WhatsAppButtonProps extends React.AnchorHTMLAttributes<HTMLAnchorElement> {
@@ -12,18 +12,25 @@ interface WhatsAppButtonProps extends React.AnchorHTMLAttributes<HTMLAnchorEleme
   icon?: boolean;
   children?: React.ReactNode;
   className?: string;
+  fieldPath?: string;
 }
 
 export function WhatsAppButton({
-  message = "Hi! I would like to inquire about your shoe collection.",
+  message,
   variant = "primary",
   size = "md",
   icon = true,
-  children = "Chat on WhatsApp",
+  children,
   className,
+  fieldPath,
   ...props
 }: WhatsAppButtonProps) {
-  const url = getWhatsAppUrl(message);
+  const siteData = useSiteData();
+  const rawNumber = siteData.content?.common?.whatsappNumber ?? "+94 77 123 4567";
+  const defaultText = siteData.content?.common?.headerCtaText ?? "WhatsApp Us";
+  const label = children ?? defaultText;
+  const targetMessage = message ?? "Hi! I'm browsing your shoe store.";
+  const url = getWhatsAppUrlFromNumber(rawNumber, targetMessage);
 
   const baseStyles = "inline-flex items-center justify-center font-medium rounded-full transition-all duration-200 cursor-pointer select-none active:scale-[0.98]";
   
@@ -50,7 +57,14 @@ export function WhatsAppButton({
       {...props}
     >
       {icon && <MessageCircle className={size === "sm" ? "w-3.5 h-3.5 fill-current/10" : size === "lg" ? "w-5 h-5" : "w-4 h-4"} />}
-      <span>{children}</span>
+      {fieldPath === "common.headerCtaText" && <span data-preview-field-path="common.headerCtaText">{label}</span>}
+      {fieldPath === "home.heroSecondaryCtaText" && <span data-preview-field-path="home.heroSecondaryCtaText">{label}</span>}
+      {fieldPath === "home.ctaButtonText" && <span data-preview-field-path="home.ctaButtonText">{label}</span>}
+      {fieldPath === "shop.bannerCtaText" && <span data-preview-field-path="shop.bannerCtaText">{label}</span>}
+      {fieldPath === "shop.bottomBannerCtaText" && <span data-preview-field-path="shop.bottomBannerCtaText">{label}</span>}
+      {fieldPath === "about.bottomCtaButtonText" && <span data-preview-field-path="about.bottomCtaButtonText">{label}</span>}
+      {fieldPath === "contact.whatsappCardButtonText" && <span data-preview-field-path="contact.whatsappCardButtonText">{label}</span>}
+      {!fieldPath && <span>{label}</span>}
     </a>
   );
 }
